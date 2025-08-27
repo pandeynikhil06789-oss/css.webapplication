@@ -1,0 +1,138 @@
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #dbe9f1); /* softer background gradient */
+  margin: 0;
+  padding: 20px 10px;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #056839, #048511); /* deeper green gradient */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+header nav a {
+  color: #d1fae5; /* soft mint green */
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #ff6b6b; /* coral red hover */
+}
+
+/* Sections */
+section {
+  background: white;
+  max-width: 75%;
+  margin: 0 auto 50px auto;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  color: #056839; /* same green as header */
+  border-bottom: 3px solid #ff6b6b; /* coral underline */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+pre {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+  overflow-x: auto;
+}
+
+/* Form */
+#form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.06);
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.form-control {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.form-control label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-control input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form-control small {
+  color: #e53e3e; /* clearer red */
+  visibility: hidden;
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+  font-size: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #056839;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #048511;
+}
+
+.form-control.success input {
+  border-color: #3b82f6; /* accessible blue for success */
+}
+
+.form-control.error input {
+  border-color: #dc2626; /* brighter red for errors */
+}
+
+.form-control.error small {
+  visibility: visible;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a; /* deep navy blue */
+  color: white;
+  border-radius: 8px;
+  margin-top: 20px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
